@@ -1,0 +1,17 @@
+[project]
+name = "chempkg"
+version = "0.1.0"
+authors = [
+{ name = "Pan Irene", email = "ireneyilan.pan@icloud.com" }
+]
+description = "Package Python pour la modélisation d'atomes, molécules et réactions chimiques"
+requires-python = " >=3.10"
+dependencies = [
+    "numpy",
+    "matplotlib"
+]
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["chempkg"]
